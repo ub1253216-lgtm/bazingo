@@ -1,0 +1,586 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap');
+
+@font-face {
+    font-family: EthnocentricRg;
+    src: url(../font/EthnocentricRg/ethnocentric\ rg.ttf);
+}
+
+@font-face {
+    font-family: Myriad Pro;
+    src: url(../font/MyriadPro/MYRIADPRO-REGULAR.OTF);
+}
+
+@font-face {
+    font-family: OpenSans;
+    src: url(../font/Bebas_Neue/BebasNeue-Regular.ttf);
+}
+
+@font-face {
+    font-family: ITCAvantGardePro;
+    src: url(../font/ITCAvantGardePro/ITC\ Avant\ Garde\ Demi.TTF);
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+    border: none;
+    outline: none;
+    background: none;
+    /* text-decoration: none; */
+    /* list-style-type: none; */
+
+}
+
+body {
+    background: url(../images/back.jpg);
+}
+
+.wrapper {
+    max-width: 990px;
+    width: 100%;
+    height: auto;
+    margin: auto;
+
+}
+
+.header {
+    width: 100%;
+    height: 825px;
+    background: url(../images/header.jpg)no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.logo {
+    margin-top: 70px;
+}
+
+
+.header h2 {
+    font-family: ITCAvantGardePro;
+    font-size: 3.6rem;
+    color: #ffffff;
+    font-weight: normal;
+    margin-bottom: 80px;
+}
+
+.nav {
+    position: absolute;
+    top: 35px;
+    left: 105px;
+}
+
+.nav ul li {
+    font-size: 2.5rem;
+    color: #4a4f4a;
+    line-height: 40px;
+}
+
+.nav ul li a {
+    font-family: Open Sans;
+    font-size: 1.8rem;
+    color: #a9aaa9;
+    transition: all 0.3s linear;
+    text-decoration: none;
+}
+
+.nav ul li:hover {
+    color: #ed1c24;
+}
+
+.nav ul li:hover a {
+    color: #fff;
+    margin-left: -13px;
+
+}
+
+.head,
+.head-2,
+.head-4 {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.head-5 {
+    flex-direction: column;
+}
+
+.head-3 {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.head h2,
+.head-3 h2 {
+    font-family: EthnocentricRg;
+    font-size: 3.5rem;
+    color: #ed1c24;
+    padding: 60px 0px;
+}
+
+.head span,
+.head-2 span,
+.head-3 span,
+.head-4 span,
+.head-5 span {
+    color: #000000;
+}
+
+
+
+.head-5 {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 40px 0px;
+}
+
+.head-5 h2 {
+    font-family: EthnocentricRg;
+    font-size: 3.7rem;
+    color: #ed1c24;
+    margin-bottom: 20px;
+}
+
+.row1,
+.row3,
+.row5 {
+
+    width: 100%;
+
+    background-color: #ed1c24;
+
+}
+
+.shape {
+    width: 0px;
+    height: 0px;
+    border-top: 130px solid#ed1c24;
+    border-left: 90px solid transparent;
+    border-right: 90px solid transparent;
+    margin: auto;
+}
+
+.flex {
+    width: 100%;
+
+    flex-wrap: wrap;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0px;
+}
+
+.row1-col {
+    width: 205px;
+    height: 360px;
+    display: flex;
+    margin: auto;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.icons {
+    width: 51px;
+    height: 48px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    padding: 20px;
+
+}
+
+.icons a {
+    display: inline-block;
+}
+
+.row1-col h2 {
+    font-family: Bebas Neue;
+    font-size: 1.8rem;
+    color: #fff;
+    font-weight: normal;
+}
+
+.row1-col p {
+    font-family: ITCAvantGardePro;
+    font-size: 0.8rem;
+    color: #fff;
+    text-align: justify;
+
+    line-height: 18px;
+
+
+}
+
+.head-2 h2,
+.head-4 h2 {
+    font-family: EthnocentricRg;
+    font-size: 3.5rem;
+    color: #27a9e1;
+    padding: 40px 0px;
+}
+
+.row2 {
+    width: 100%;
+
+    background-color: #27a9e1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 35px;
+}
+
+.row2 h2 {
+    font-family: Bebas Neue;
+    font-size: 2.5rem;
+    color: #fff;
+    font-weight: normal;
+    margin: 0px;
+}
+
+.row2 p {
+    font-family: ITCAvantGardePro;
+    font-size: 1.1rem;
+    color: #fff;
+    margin-bottom: 60px;
+    padding: 0px 10px;
+}
+
+.shape-2 {
+    width: 0px;
+    height: 0px;
+    border-top: 130px solid #27a9e1;
+    border-left: 90px solid transparent;
+    border-right: 90px solid transparent;
+    margin: auto;
+}
+
+.row3-col {
+    width: 100%;
+    flex-wrap: wrap;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 65px 0px;
+}
+
+.row3-child {
+    width: 300px;
+    height: 380px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.man {
+    width: 100%;
+    height: 280px;
+    background-color: #000000;
+    clip-path: polygon(13% 11%, 66% 0, 90% 49%, 55% 94%, 4% 63%);
+    display: flex;
+    justify-content: center;
+}
+
+.man img {
+    width: 272px;
+    height: 243px;
+    display: flex;
+    align-self: flex-end;
+}
+
+.row3-child h2 {
+    width: 95px;
+    height: 70px;
+    font-family: Bebas Neue;
+    font-size: 2.5rem;
+    color: #fff;
+    font-weight: normal;
+}
+
+.row3-child span {
+    font-family: ITCAvantGardePro;
+    font-size: 1.2rem;
+    color: #fff;
+
+    display: block;
+}
+
+.row4 {
+    width: 100%;
+
+    background-color: #27a9e1;
+}
+
+.row4-col {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.row4-child {
+    width: 305px;
+    height: 268px;
+    background-color: #fff;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    margin: 40px 0px;
+}
+
+.row4-child span a {
+    font-family: ITCAvantGardepro;
+    font-size: 0.7rem;
+    background: none;
+    color: #000000;
+    text-decoration-line: underline;
+    padding-bottom: 40px;
+}
+
+.row4-child h2 {
+
+    font-family: Bebas Neue;
+    font-size: 2.1rem;
+    color: #27a9e1;
+    font-weight: normal;
+    margin: 0px;
+    padding-top: 15px;
+}
+
+.row4-child span {
+    color: #000000;
+}
+
+.row4-child p {
+    width: 280px;
+    font-family: ITCAvantGardePro;
+    font-size: 0.7rem;
+    color: #46bdf1;
+    line-height: 21px;
+    text-align: justify;
+    margin: auto;
+    padding-bottom: 20px;
+}
+
+.row4-child p:nth-child(5) {
+    height: 0px;
+}
+
+.row4-child a {
+    font-family: Bebas Neue;
+    font-size: 1.0rem;
+    color: #fff;
+    font-weight: normal;
+    background-color: #1c98cd;
+    display: block;
+    padding: 10px 0px;
+    text-decoration: none;
+}
+
+.head-5 p {
+
+    font-family: ITCAvantGardepro;
+    font-size: 1.3rem;
+    color: #939292;
+   
+}
+
+.row5-col {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    padding: 40px 0px;
+}
+
+.row5-col span {
+    display: block;
+}
+
+.row5-col h2 {
+    font-family: Bebas Neue;
+    font-size: 2.5rem;
+    color: #fff;
+    font-weight: normal;
+    margin: 0px;
+   
+}
+
+.row5-col a,
+.row5-col p {
+    font-family: ITCAvantGardePro;
+    font-size: 1.1rem;
+    color: #000000;
+}
+.row5-col a{
+    padding-bottom: 30px;
+}
+.row5-col p {
+    color: #fff;
+    font-weight: normal;
+    padding: 0px 10px;
+}
+
+.row5-col2 {
+    width: 100%;
+    text-align: start;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 50px;
+}
+
+.row5-child1,
+.row5-child2 {
+    width: 450px;
+
+}
+
+.row5-child1 h3,
+.row5-child2 h3,
+.row5-col3 h3 {
+
+    font-family: Bebas Neue;
+    font-size: 1.8rem;
+    color: #fff;
+    font-weight: normal;
+    margin: 0px;
+}
+
+.row5-child1 form,
+.row5-child2 form {
+    width: 448px;
+    height: 55px;
+    border: 2px solid #fff;
+    border-radius: 4px;
+
+}
+
+.row5-child1 form input,
+.row5-child2 form input {
+    width: 400px;
+    height: 55px;
+    margin-left: 15px;
+    font-family: ITCAvantGardePro;
+    font-size: 1.1rem;
+    color: #ff5f65;
+}
+
+.row5-child1 form input::placeholder,
+.row5-child2 form input::placeholder {
+    color: #ff5f65;
+    font-family: ITCAvantGardePro;
+    font-size: 1.1rem;
+}
+
+.row5-col3 {
+    width: 100%;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+}
+
+.row5-col3 form {
+    width: 988px;
+
+    border: 2px solid #fff;
+    border-radius: 4px;
+
+}
+
+.row5-col3 textarea {
+    width: 950px;
+    height: 115px;
+    font-family: ITCAvantGardePro;
+    font-size: 1.1rem;
+    color: #fe5b61;
+    padding: 20px;
+}
+
+.row5-col3 textarea::placeholder {
+    font-family: ITCAvantGardePro;
+    font-size: 1.1rem;
+    color: #fe5b61;
+
+}
+
+.row5-col3 input {
+    width: 180px;
+    height: 50px;
+    font-family: Bebas Neue;
+    background-color: #fff;
+  
+    border-radius: 5px;
+    display: flex;
+    font-size: 1.8rem;
+    color: #ed1c24;
+    box-shadow: 0px 10px 0px#ba0103;
+    margin-top: 20px;
+}
+
+.footer {
+    width: 100%;
+    height: 230px;
+    background-color: #3f3d3d;
+    margin-top: 120px;
+}
+
+.footer-col {
+    width: 100%;
+    height: 230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.footer-col ul {
+
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+}
+
+.footer-col ul li a:hover i {
+    background-color: #dfdfdf;
+    color: #000000;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+}
+
+.footer-col ul li a i {
+    width: 35px;
+    height: 40px;
+    background-color: #202020;
+    color: #fff;
+    border-bottom-left-radius: 6px;
+    border-top-right-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.footer-col p {
+    font-family: Open Sans;
+    font-size: 1.1rem;
+    color: #fff;
+}

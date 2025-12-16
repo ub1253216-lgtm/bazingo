@@ -1,0 +1,405 @@
+@media(max-width:768px) {
+    .header {
+        height: 700px;
+    }
+
+    .nav {
+        top: 170px;
+        left: 85px;
+    }
+
+    .nav ul li {
+        font-size: 1.9rem;
+    }
+
+    .nav ul li a {
+        font-size: 1.6rem;
+    }
+
+    .header h2 {
+        font-size: 2.5rem;
+       
+    }
+
+.row1-col{
+    width: 258px;
+}
+
+    .row2 h2 {
+        font-size: 2rem;
+    }
+
+    .head-3 h2,
+    .head-5 h2 {
+        font-size: 3.8rem;
+    }
+
+    .head-4 h2 {
+        font-size: 3.1rem;
+    }
+
+    .row2 p {
+        margin-bottom: 30px;
+        font-size: 0.9rem;
+
+    }
+
+    .row4-child {
+        margin: 40px 30px;
+    }
+
+    .row5-child1,
+    .row5-child2 {
+        width: 340px;
+        margin: auto;
+    }
+
+    .row5-child1 form,
+    .row5-child2 form {
+        width: 340px;
+    }
+
+    .row5-child1 form input,
+    .row5-child2 form input {
+        width: 315px;
+    }
+
+    .row5-col3 {
+        width: 95%;
+        margin: 30px auto;
+    }
+
+    .row5-col3 form {
+        width: 721px;
+        margin: auto;
+
+    }
+
+    .row5-col3 textarea {
+        width: 680px;
+    }
+}
+
+@media(max-width:640px) {
+
+    .header h2 {
+        font-size: 2.4rem;
+    }
+
+    .row1-col {
+        width: 215px;
+    }
+
+    .row2 p {
+        font-size: 0.9rem;
+    }
+
+    .head-4 h2 {
+        font-size: 2.6rem;
+    }
+
+    .row4-child {
+        margin: 40px auto;
+    }
+
+    .head-5 p {
+
+        font-size: 1.2rem;
+    }
+
+    .row5-col p,
+    .row5-col a {
+        font-size: 0.9rem;
+    }
+
+    .row5-child1,
+    .row5-child2 {
+        width: 280px;
+        margin: auto;
+    }
+
+    .row5-child1 form,
+    .row5-child2 form {
+        width: 280px;
+    }
+
+    .row5-child1 form input,
+    .row5-child2 form input {
+        width: 250px;
+    }
+
+    .row5-col3 {
+        width: 94%;
+
+    }
+
+    .row5-col3 form {
+        width: 600px;
+
+    }
+
+    .row5-col3 textarea {
+        width: 560px;
+    }
+
+    .button a {
+        font-size: 1.5rem;
+    }
+
+    .footer-col p {
+
+        font-size: 0.9rem;
+    }
+
+
+}
+
+@media(max-width:480px) {
+
+    .nav {
+        top: 180px;
+        left: 65px;
+    }
+
+    .nav ul li a {
+        font-size: 1.5rem;
+    }
+
+    .header h2 {
+        font-size: 1.7rem;
+    }
+
+    .head h2 {
+        font-size: 2.7rem;
+    }
+
+    .row1-col {
+        width: 242px;
+    }
+    .logo img{
+        width: 180px;
+        height: 50px;
+    }
+
+    .head-2 h2 {
+
+        font-size: 2.9rem;
+
+    }
+
+    .row2 p {
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    .head-4 h2 {
+        font-size: 2rem;
+    }
+
+    .head-5 h2 {
+        font-size: 3.5rem;
+    }
+
+    .head-5 p {
+        font-size: 1.1rem;
+        text-align: center;
+    }
+
+    .row5-col2 {
+        flex-direction: column;
+    }
+
+    .row5-child1,
+    .row5-child2 {
+        width: 435px;
+        margin: 15px auto;
+    }
+
+    .row5-child1 form,
+    .row5-child2 form {
+        width: 430px;
+    }
+
+    .row5-child1 form input,
+    .row5-child2 form input {
+        width: 400px;
+    }
+
+    .row5-col3 {
+        width: 91%;
+    }
+
+    .row5-col3 input {
+        width: 140px;
+        font-size: 1.5rem;
+
+    }
+
+    .row5-col3 form {
+        width: 431px;
+    }
+
+    .row5-col3 textarea {
+        width: 391px;
+    }
+
+}
+
+@media(max-width:430px) {
+
+    .nav ul li {
+        font-size: 1.7rem;
+    }
+
+    .nav ul li a {
+        font-size: 1.3rem;
+    }
+
+    .header h2 {
+        font-size: 1.3rem;
+        
+    }
+
+    .head h2 {
+        font-size: 2.1rem;
+    }
+
+    .head-2 h2 {
+        font-size: 2.2rem;
+    }
+
+    .row2 h2 {
+        font-size: 1.5rem;
+    }
+
+    .row2 p {
+        font-size: 0.8rem;
+    }
+
+    .head-3 h2,
+    .head-5 h2 {
+        font-size: 3.3rem;
+    }
+
+    .head-4 h2 {
+        font-size: 1.5rem;
+    }
+
+    .head-5 h2 {
+        font-size: 2.7rem;
+    }
+
+    .head-5 p {
+        font-size: 0.9rem;
+        text-align: center;
+    }
+
+    .row5-child1,
+    .row5-child2 {
+        width: 93%;
+        margin: 10px auto;
+    }
+
+    .row5-child1 form,
+    .row5-child2 form {
+        width: 329px;
+        margin: auto;
+    }
+
+
+    .row5-child1 form input,
+    .row5-child2 form input {
+        width: 304px;
+        margin-left: 10px;
+    }
+
+    .row5-col3 form {
+        width: 321px;
+    }
+
+    .row5-col3 textarea {
+        width: 280px;
+    }
+
+    .row5-col3 input {
+        width: 120px;
+        font-size: 1.4rem;
+        height: 42px;
+    }
+
+    .footer-col p {
+
+        font-size: 0.8rem;
+
+    }
+
+}
+
+@media(max-width:320px) {
+    .nav ul li {
+        font-size: 1.6rem;
+    }
+
+    .nav ul li a {
+        font-size: 1.2rem;
+    }
+
+    .header h2 {
+        font-size: 1.2rem;
+      
+    }
+
+    .nav {
+        top: 230px;
+    }
+
+    .head-2 h2 {
+        font-size: 2rem;
+    }
+
+    .head-4 h2 {
+        font-size: 1.3rem;
+    }
+
+    .head-5 h2 {
+        font-size: 2.5rem;
+    }
+
+    .head-5 p {
+        font-size: 0.8rem;
+    }
+
+    .row5-child1,
+    .row5-child2 {
+        width: 92%;
+        margin: 15px auto;
+    }
+
+    .row5-child1 form,
+    .row5-child2 form {
+        width: 291px;
+        margin: auto;
+    }
+
+    .row5-child1 form input,
+    .row5-child2 form input {
+        width: 272px;
+        margin-left: 10px;
+    }
+
+    .row5-child1 h3,
+    .row5-child2 h3,
+    .row5-col3 h3 {
+
+        font-size: 1.6rem;
+
+    }
+
+    .row5-col3 form {
+        width: 290px;
+    }
+
+    .row5-col3 textarea {
+        width: 250px;
+    }
+}
